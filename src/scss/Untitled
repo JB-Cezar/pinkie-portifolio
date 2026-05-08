@@ -1,0 +1,11 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: $fontFamily;
+}
+main{
+    @include flexCol(3vh);
+    @include flexCenter;
+    padding-top: 3vh;
+    background-color: $mainColor;
+}
