@@ -1,0 +1,22 @@
+.nav {
+  @include flex-row(0.75rem);
+  border-bottom: 1px solid $line-soft;
+  flex-wrap: wrap;
+}
+
+.nav a {
+  text-decoration: none;
+  padding: 0.55rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid #e3bdf5;
+  color: #6f388e;
+  transition: 0.2s ease;
+  background: $surface;
+}
+
+.nav a.active,
+.nav a:hover {
+  background: $accent;
+  color: #ffffff;
+  border-color: $accent;
+}

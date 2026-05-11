@@ -5,7 +5,6 @@ import Footer from './componentes/Footer'
 import MainPage from './componentes/pages/MainPage'
 import AboutMe from './componentes/pages/AboutMe'
 import Galery from './componentes/pages/Galery'
-import './App.css'
 
 function App() {
   return (

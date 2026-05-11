@@ -1,0 +1,79 @@
+.content {
+  padding: 1.5rem;
+}
+
+.page h1,
+.page h2 {
+  margin-top: 0;
+  margin-bottom: 0.9rem;
+}
+
+.page p {
+  margin: 0;
+  max-width: 680px;
+  color: $text-secondary;
+  line-height: 1.6;
+}
+
+.hero-section {
+  @include flex-col(1.2rem);
+}
+
+.main-layout {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: 1.5fr 1fr;
+  gap: 1rem;
+}
+
+.comments-card {
+  @include card(1.2rem);
+  min-height: 100%;
+}
+
+.comments-card h3 {
+  margin: 0 0 0.8rem;
+  color: #6f338f;
+}
+
+.comments-card ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.8rem;
+}
+
+.comments-card li {
+  background: $surface-soft;
+  border: 1px solid #f1d7ff;
+  border-radius: 12px;
+  padding: 0.8rem;
+  color: #6f4a85;
+}
+
+.right-stack {
+  display: grid;
+  gap: 0.9rem;
+}
+
+.info-card {
+  @include card;
+}
+
+.info-card h3 {
+  margin: 0 0 0.75rem;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  gap: 0.5rem;
+}
+
+.info-card li {
+  color: $text-secondary;
+  font-size: 0.95rem;
+}

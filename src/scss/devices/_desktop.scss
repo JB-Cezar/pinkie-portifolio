@@ -1,6 +1,6 @@
-@import "../devices/AboutMe/desktop.scss";
-@import "../devices/Footer/desktop.scss";
-@import "../devices/Galery/desktop.scss";
-@import "../devices/Header/desktop.scss";
-@import "../devices/MainPage/desktop.scss";
-@import "../devices/NaveBar/desktop.scss";
+@import './Header/desktop';
+@import './NaveBar/desktop';
+@import './MainPage/desktop';
+@import './AboutMe/desktop';
+@import './Gallery/desktop';
+@import './Footer/desktop';

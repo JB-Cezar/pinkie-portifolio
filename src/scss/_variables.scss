@@ -1,15 +1,21 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Lato:wght@100;300;400;700;900&family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Noto+Sans:wght@100;200;300;400;500;600;700;800;900&family=Nunito:wght@200;300;400;500;600;700;800;900;1000&family=Open+Sans:wght@300;400;500;600;700;800&family=Roboto+Slab:wght@100;200;300;400;500;600;700;800;900&family=Source+Sans+Pro:wght@200;300;400;600;700;900&display=swap");
-// Screen Size
-$mobileVersion: 200px;
-$tabletVersion: 600px;
-$desktopVersion: 1000px;
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap');
 
-// Colors
-$mainColor: #27374D;
-$hover: black;
-$color2: #9DB2BF;
-$p: #DDE6ED;
-$box: #526D82;
+// Breakpoints
+$tablet: 850px;
+$mobile: 560px;
 
-// Font Families
-$fontFamily: "Noto Sans", sans-serif;
+// Typography
+$font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+
+// Palette
+$text-primary: #4b235e;
+$text-secondary: #7a4d91;
+$background-base: #fff7ff;
+$surface: #ffffff;
+$surface-soft: #fef8ff;
+$line-soft: #efdbfb;
+$line-medium: #e4c1f6;
+$line-strong: #ddb7f2;
+$accent: #e26cef;
+$accent-strong: #9d46c7;
+$accent-muted: #f3e2fc;

@@ -14,7 +14,9 @@ function Footer() {
           <FaInstagram />
         </a>
       </div>
-      <p>{new Date().getFullYear()} {t('brand')} - {t('footerText')}</p>
+      <p>
+        © {new Date().getFullYear()} {t('brand')} - {t('footerText')}
+      </p>
     </footer>
   )
 }

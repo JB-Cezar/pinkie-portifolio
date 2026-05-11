@@ -1,6 +1,4 @@
-@import "../devices/AboutMe/tablet.scss";
-@import "../devices/Footer/tablet.scss";
-@import "../devices/Galery/tablet.scss";
-@import "../devices/Header/tablet.scss";
-@import "../devices/MainPage/tablet.scss";
-@import "../devices/NaveBar/tablet.scss";
+@import './Header/tablet';
+@import './MainPage/tablet';
+@import './AboutMe/tablet';
+@import './Gallery/tablet';

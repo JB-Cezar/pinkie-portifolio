@@ -25,8 +25,8 @@ function MainPage() {
             <p>{t('cards.identityText')}</p>
           </article>
           <article className="info-card">
-            <h3>{t('cards.socialTitle')}</h3>
-            <p>{t('cards.socialText')}</p>
+            <h3>{t('cards.skillsTitle')}</h3>
+            <p>{t('cards.skillsText')}</p>
           </article>
           <article className="info-card">
             <h3>{t('education.title')}</h3>
@@ -34,6 +34,7 @@ function MainPage() {
               <li>{t('education.item1')}</li>
               <li>{t('education.item2')}</li>
               <li>{t('education.item3')}</li>
+              <li>{t('education.item4')}</li>
             </ul>
           </article>
           <article className="info-card">

@@ -1,0 +1,5 @@
+@include tablet-down {
+  .main-layout {
+    grid-template-columns: 1fr;
+  }
+}

@@ -1,0 +1,5 @@
+@include mobile-down {
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+}

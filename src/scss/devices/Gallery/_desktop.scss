@@ -1,0 +1,85 @@
+.project-grid {
+  margin-top: 1.2rem;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.project-card {
+  border: 1px solid $line-medium;
+  border-radius: 12px;
+  overflow: hidden;
+  background: $surface;
+  color: inherit;
+  text-align: left;
+  cursor: pointer;
+  padding: 0;
+}
+
+.project-card img {
+  display: block;
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+}
+
+.project-card div {
+  padding: 0.75rem;
+}
+
+.project-card h3 {
+  margin: 0 0 0.3rem;
+  font-size: 1rem;
+}
+
+.project-card p {
+  margin: 0;
+  font-size: 0.85rem;
+}
+
+.modal-overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(94, 43, 119, 0.3);
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  z-index: 30;
+}
+
+.modal-content {
+  width: min(700px, 100%);
+  border: 1px solid $line-medium;
+  border-radius: 16px;
+  background: $surface;
+  padding: 1rem;
+  position: relative;
+}
+
+.modal-content img {
+  width: 100%;
+  border-radius: 10px;
+  margin-bottom: 0.8rem;
+}
+
+.modal-content h3 {
+  margin: 0 0 0.35rem;
+}
+
+.modal-date {
+  margin-bottom: 0.6rem !important;
+  color: #b159d0 !important;
+}
+
+.modal-close {
+  position: absolute;
+  right: 0.8rem;
+  top: 0.8rem;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #d4afea;
+  background: #fdefff;
+  color: #6f388e;
+  cursor: pointer;
+}
