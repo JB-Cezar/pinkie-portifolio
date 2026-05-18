@@ -45,10 +45,15 @@
   place-items: center;
   padding: 1rem;
   z-index: 30;
+  overflow-y: auto;
+  overscroll-behavior: contain;
 }
 
 .modal-content {
   width: min(700px, 100%);
+  max-height: calc(100dvh - 2rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
   border: 1px solid $line-medium;
   border-radius: 16px;
   background: $surface;
@@ -72,9 +77,12 @@
 }
 
 .modal-close {
-  position: absolute;
-  right: 0.8rem;
-  top: 0.8rem;
+  position: sticky;
+  top: 0;
+  z-index: 1;
+  margin-left: auto;
+  margin-bottom: 0.5rem;
+  display: block;
   width: 32px;
   height: 32px;
   border-radius: 50%;
